@@ -1,0 +1,17 @@
+<BASEPATH>
+<ModelPath_1_2_7>/home/etpl/CHETAK/Algorithm/Model/Model_1/model1.pt</ModelPath_1_2_7>
+<ModelPath_3_6>/home/etpl/CHETAK/Algorithm/Model/Model_2/model2.pt</ModelPath_3_6>
+<ModelPath_4_5_8>/home/etpl/CHETAK/Algorithm/Model/Model_3/model3.pt</ModelPath_4_5_8>
+<Model_5>/home/etpl/CHETAK/Algorithm/Model/Model_5/model5.pt</Model_5>
+<ModelPath_CROP>/home/etpl/CHETAK/Algorithm/Model/Model_4/model4.pt</ModelPath_CROP>
+<Model_6>/home/etpl/CHETAK/Algorithm/Model/Model_6/model6.pt</Model_6>
+<Raw_Images>/home/etpl/CHETAK/Algorithm/Raw_Images</Raw_Images>
+<Inference_images>/home/etpl/Inference_Images</Inference_images>
+<RAW_BACKUP_IMAGES>/home/etpl/CHETAK/Algorithm/RAW_BACKUP_IMAGES</RAW_BACKUP_IMAGES>
+<NOTOK_IMAGES>/home/etpl/CHETAK/Algorithm/NOTOK</NOTOK_IMAGES>
+<DATABASE_NAME>chetak_db</DATABASE_NAME>
+<TABEL_NAME>vision_results</TABEL_NAME>
+<USER_NAME>root</USER_NAME>
+<PASSWORD>Etpl@123</PASSWORD>
+<HOST>localhost</HOST>
+</BASEPATH>

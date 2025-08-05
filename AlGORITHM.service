@@ -1,0 +1,13 @@
+[Unit]
+Description=Flask Application
+After=network.target
+
+[Service]
+User=etpl
+WorkingDirectory=/home/etpl/CHETAK/Algorithm
+ExecStart=/usr/bin/python3 /home/etpl/CHETAK/Algorithm/ALGORITHM_V4.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+

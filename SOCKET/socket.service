@@ -1,0 +1,16 @@
+[Unit]
+Description=Flask Application
+After=network.target
+
+[Service]
+User=etpl
+WorkingDirectory=/home/etpl/CHETAK/Algorithm/SOCKET
+ExecStart=/usr/bin/python3 /home/etpl/CHETAK/Algorithm/SOCKET/socketio_v3.py
+Restart=always
+Environment=FLASK_APP=/home/etpl/CHETAK/Algorithm/SOCKET/socketio_v3.py
+Environment=FLASK_ENV=production
+
+[Install]
+WantedBy=multi-user.target
+
+
